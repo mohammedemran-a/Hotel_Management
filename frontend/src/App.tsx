@@ -11,7 +11,6 @@ import { CartProvider } from "@/contexts/CartContext";
 import Index from "./pages/Index";
 import Rooms from "./pages/Rooms";
 import Services from "./pages/Services";
-import Matches from "./pages/Matches";
 import Contact from "./pages/Contact";
 import Auth from "./pages/Auth";
 import Bot from "./pages/Bot";
@@ -23,11 +22,11 @@ import AdminRooms from "./pages/admin/AdminRooms";
 import AdminBookings from "./pages/admin/AdminBookings";
 import AdminServices from "./pages/admin/AdminServices";
 import AdminOrders from "./pages/admin/AdminOrders";
-import AdminMatches from "./pages/admin/AdminMatches";
 import AdminUsers from "./pages/admin/AdminUsers";
 import AdminRoles from "./pages/admin/AdminRoles";
 import AdminNotifications from "./pages/admin/AdminNotifications";
 import AdminSettings from "./pages/admin/AdminSettings";
+import AdminAds from "./pages/admin/AdminAds";
 
 // Zustand Store
 import { useAuthStore } from "@/store/useAuthStore";
@@ -35,7 +34,6 @@ import { useAuthStore } from "@/store/useAuthStore";
 // الحماية
 import ProtectedRoute from "@/components/auth/ProtectedRoute";
 import GuestRoute from "@/components/auth/GuestRoute";
-import AdminAds from "./pages/admin/AdminAds";
 
 const queryClient = new QueryClient();
 
@@ -65,7 +63,6 @@ const App = () => {
             <Sonner />
             <BrowserRouter>
               <Routes>
-
                 {/* صفحة تسجيل الدخول — تظهر فقط للضيوف */}
                 <Route
                   path="/auth"
@@ -101,15 +98,6 @@ const App = () => {
                   element={
                     <ProtectedRoute>
                       <Services />
-                    </ProtectedRoute>
-                  }
-                />
-
-                <Route
-                  path="/matches"
-                  element={
-                    <ProtectedRoute>
-                      <Matches />
                     </ProtectedRoute>
                   }
                 />
@@ -179,15 +167,6 @@ const App = () => {
                 />
 
                 <Route
-                  path="/admin/matches"
-                  element={
-                    <ProtectedRoute>
-                      <AdminMatches />
-                    </ProtectedRoute>
-                  }
-                  
-                />
-                <Route
                   path="/admin/ads"
                   element={
                     <ProtectedRoute>
@@ -234,7 +213,6 @@ const App = () => {
 
                 {/* صفحة غير موجودة */}
                 <Route path="*" element={<NotFound />} />
-
               </Routes>
             </BrowserRouter>
           </TooltipProvider>

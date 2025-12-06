@@ -20,26 +20,29 @@ const HeroSection = () => {
           {/* الشارة العلوية */}
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 animate-bounce-in">
             <Sparkles className="h-4 w-4 text-primary" />
-            <span className="text-sm font-medium text-primary">أفضل استراحة في صنعاء</span>
+            <span className="text-sm font-medium text-primary">
+              نظام احترافي لإدارة الفنادق
+            </span>
           </div>
 
           {/* العنوان الرئيسي الجديد */}
           <h1 className="text-5xl md:text-7xl font-bold leading-tight animate-fade-in">
             <span className="bg-gradient-to-l from-primary via-accent to-primary bg-clip-text text-transparent">
-              نادي واستراحة بي إن دريم
+              نظام إدارة الفنادق
             </span>
             <br />
             <span className="text-foreground text-2xl md:text-4xl">
-              حيث تبدأ لحظات الراحة والمتعة الحقيقية.
+              إدارة ذكية وسريعة للفنادق بكل سهولة.
             </span>
           </h1>
 
-          {/* الوصف */}
+          {/* الوصف الجديد */}
           <p
             className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto animate-fade-in"
             style={{ animationDelay: "0.2s" }}
           >
-            استمتع بأفضل تجربة للراحة والفخامة مع خدماتنا المتميزة وغرفنا العصرية المصممة لتوفر لك تجربة لا تنسى.
+            نظام متكامل لإدارة الغرف والحجوزات والعملاء والخدمات، يساعدك على تشغيل فندقك
+            بكفاءة عالية واحترافية.
           </p>
 
           {/* أزرار الدعوة إلى الإجراء */}
@@ -53,7 +56,7 @@ const HeroSection = () => {
                 className="gap-2 shadow-elegant hover:shadow-glow transition-smooth text-lg px-8 py-6"
               >
                 <CalendarCheck className="h-5 w-5" />
-                احجز الآن
+                ابدأ الآن
               </Button>
             </Link>
             <Link to="/services">
@@ -62,7 +65,7 @@ const HeroSection = () => {
                 variant="outline"
                 className="gap-2 text-lg px-8 py-6 hover-lift"
               >
-                استكشف الخدمات
+                استكشف المميزات
               </Button>
             </Link>
           </div>

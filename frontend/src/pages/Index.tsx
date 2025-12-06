@@ -5,7 +5,7 @@ import BottomNav from "@/components/layout/BottomNav";
 import HeroSection from "@/components/home/HeroSection";
 import FeaturedRooms from "@/components/home/FeaturedRooms";
 import ServicesPreview from "@/components/home/ServicesPreview";
-import MatchesWidget from "@/components/home/MatchesWidget";
+// import MatchesWidget from "@/components/home/MatchesWidget";
 import AdsSection from "@/components/home/AdsSection";
 import { NotificationSheet } from "@/components/notifications/NotificationSheet";
 
@@ -25,7 +25,7 @@ const Index = () => {
         <AdsSection />
         <FeaturedRooms />
         <ServicesPreview />
-        <MatchesWidget />
+        {/* <MatchesWidget /> */}
       </main>
       <Footer />
       <BottomNav />

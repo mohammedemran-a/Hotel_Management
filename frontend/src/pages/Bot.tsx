@@ -8,8 +8,8 @@ import BottomNav from "@/components/layout/BottomNav";
 const Bot = () => {
   const [messages, setMessages] = useState([
     {
-      sender: "bot",
-      text: "👋 أهلاً بك! أنا مساعد Binadream الذكي، كيف يمكنني مساعدتك اليوم؟",
+    sender: "bot",
+    text: "👋 أهلاً بك! أنا مساعد نظام إدارة الفنادق الذكي، كيف يمكنني مساعدتك اليوم؟",
     },
   ]);
   const [input, setInput] = useState("");

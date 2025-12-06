@@ -38,7 +38,6 @@ const Navbar = () => {
     { name: "الرئيسية", path: "/", icon: Home },
     { name: "الغرف", path: "/rooms", icon: DoorOpen },
     { name: "الخدمات", path: "/services", icon: Briefcase },
-    { name: "المباريات", path: "/matches", icon: Trophy },
     { name: "البوت", path: "/bot", icon: Bot },
     { name: "تواصل معنا", path: "/contact", icon: Phone },
     {
@@ -54,7 +53,7 @@ const Navbar = () => {
   const logoSrc =
     settings.logo instanceof File
       ? URL.createObjectURL(settings.logo)
-      : settings.logo || "/BN_dream.png";
+      : settings.logo || "/Hotel_Management.jpg";
 
   return (
     <nav className="fixed top-0 right-0 left-0 z-50 bg-background/95 backdrop-blur-md border-b border-border shadow-sm">
@@ -73,10 +72,10 @@ const Navbar = () => {
               />
             </div>
             <span className="text-base sm:text-xl font-bold bg-gradient-to-l from-primary to-accent bg-clip-text text-transparent hidden sm:inline-block">
-              نادي واستراحة بي إن دريم
+             نظام إدارة الفنادق
             </span>
             <span className="text-sm font-bold bg-gradient-to-l from-primary to-accent bg-clip-text text-transparent sm:hidden">
-              بي إن إيدريم
+             إدارة الفنادق
             </span>
           </Link>
 

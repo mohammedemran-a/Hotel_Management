@@ -6,12 +6,12 @@ import { getSettings } from "@/api/settings.js";
 const Footer = () => {
   // حالة لتخزين الإعدادات مع قيم افتراضية
   const [settings, setSettings] = useState({
-    siteName: "نادي واستراحة بي إن دريم",
-    siteDescription: "استمتع بأفضل تجربة للراحة والفخامة مع خدماتنا المتميزة وغرفنا العصرية المصممة لتوفر لك تجربة لا تنسى.",
+    siteName: "نظام إدارة الفنادق",
+    siteDescription:
+      "نظام متكامل لإدارة الفنادق يسهّل إدارة الغرف والحجوزات والخدمات بكل احترافية وسهولة.",
     logo: "",
     phone: "",
     email: "",
-    // يمكنك إضافة حقول أخرى مثل العنوان إذا أضفتها في لوحة التحكم
   });
 
   // جلب الإعدادات عند تحميل المكون
@@ -40,7 +40,7 @@ const Footer = () => {
                 <img src={settings.logo} alt="Site Logo" className="w-10 h-10 rounded-full object-cover" />
               ) : (
                 <div className="w-10 h-10 rounded-full bg-gradient-to-br from-primary to-accent flex items-center justify-center">
-                  <span className="text-primary-foreground font-bold text-xl">ا</span>
+                  <span className="text-primary-foreground font-bold text-xl">ن</span>
                 </div>
               )}
               <h3 className="text-xl font-bold">{settings.siteName}</h3>
@@ -57,18 +57,17 @@ const Footer = () => {
               <li><Link to="/" className="text-muted-foreground hover:text-primary transition-smooth animated-underline">الرئيسية</Link></li>
               <li><Link to="/rooms" className="text-muted-foreground hover:text-primary transition-smooth animated-underline">الغرف</Link></li>
               <li><Link to="/services" className="text-muted-foreground hover:text-primary transition-smooth animated-underline">الخدمات</Link></li>
-              <li><Link to="/matches" className="text-muted-foreground hover:text-primary transition-smooth animated-underline">المباريات</Link></li>
+              <li><Link to="/matches" className="text-muted-foreground hover:text-primary transition-smooth animated-underline">الحجوزات</Link></li>
             </ul>
           </div>
 
-          {/* قسم "تواصل معنا" (ديناميكي ومع روابط قابلة للنقر) */}
+          {/* قسم "تواصل معنا" */}
           <div className="space-y-4 animate-fade-in" style={{ animationDelay: "0.2s" }}>
             <h3 className="text-lg font-semibold">تواصل معنا</h3>
             <ul className="space-y-3">
               {settings.phone && (
                 <li className="flex items-center gap-2 text-muted-foreground">
                   <Phone className="h-4 w-4 text-primary" />
-                  {/* ✅ الإصلاح: إضافة وسم <a> مع `tel:` */}
                   <a href={`tel:${settings.phone}`} className="hover:text-primary transition-colors">
                     {settings.phone}
                   </a>
@@ -77,13 +76,11 @@ const Footer = () => {
               {settings.email && (
                 <li className="flex items-center gap-2 text-muted-foreground">
                   <Mail className="h-4 w-4 text-primary" />
-                  {/* ✅ الإصلاح: إضافة وسم <a> مع `mailto:` */}
                   <a href={`mailto:${settings.email}`} className="hover:text-primary transition-colors">
                     {settings.email}
                   </a>
                 </li>
               )}
-              {/* العنوان لا يزال ثابتًا لأنه غير موجود في لوحة التحكم حاليًا */}
               <li className="flex items-center gap-2 text-muted-foreground">
                 <MapPin className="h-4 w-4 text-primary" />
                 <span>صنعاء، اليمن</span>
@@ -91,7 +88,7 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* قسم "تابعنا" (ثابت) */}
+          {/* قسم "تابعنا" */}
           <div className="space-y-4 animate-fade-in" style={{ animationDelay: "0.3s" }}>
             <h3 className="text-lg font-semibold">تابعنا</h3>
             <div className="flex gap-3">
@@ -102,7 +99,7 @@ const Footer = () => {
           </div>
         </div>
 
-        {/* قسم حقوق النشر (ديناميكي) */}
+        {/* حقوق النشر */}
         <div className="mt-8 pt-8 border-t border-border text-center text-muted-foreground">
           <p>© 2024 {settings.siteName}. جميع الحقوق محفوظة.</p>
         </div>

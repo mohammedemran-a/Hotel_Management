@@ -21,7 +21,7 @@ const menuItems = [
   { icon: Calendar, label: "إدارة الحجوزات", path: "/admin/bookings" },
   { icon: ShoppingBag, label: "إدارة الخدمات", path: "/admin/services" },
   { icon: ShoppingCart, label: "الطلبات الواردة", path: "/admin/orders" },
-  { icon: Trophy, label: "إدارة المباريات", path: "/admin/matches" },
+  // { icon: Trophy, label: "إدارة المباريات", path: "/admin/matches" },
   { icon: Megaphone, label: "إدارة الإعلانات", path: "/admin/ads" },
   { icon: Users, label: "إدارة المستخدمين", path: "/admin/users" },
   { icon: Shield, label: "الأدوار والصلاحيات", path: "/admin/roles" },

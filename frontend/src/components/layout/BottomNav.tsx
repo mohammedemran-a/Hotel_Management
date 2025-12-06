@@ -8,7 +8,7 @@ const BottomNav = () => {
     { name: "الرئيسية", path: "/", icon: Home },
     { name: "الغرف", path: "/rooms", icon: DoorOpen },
     { name: "الخدمات", path: "/services", icon: Briefcase },
-    { name: "المباريات", path: "/matches", icon: Trophy },
+    // { name: "المباريات", path: "/matches", icon: Trophy },
     { name: "البوت", path: "/bot", icon: Bot },
   ];
 
